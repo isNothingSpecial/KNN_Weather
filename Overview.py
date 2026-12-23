@@ -21,10 +21,10 @@ st.sidebar.header("PENGOLAHAN DATA LAPORAN CUACA DI SEATTLE DENGAN ALGORITMA KNN
 
 st.title(''' PENGOLAHAN DATA LAPORAN CUACA DI SEATTLE DENGAN ALGORITMA KNN ''')
 st.write('Bagus Rahma Aulia Chandra - A11.2017.10295')
-st.markdown('''   Dataset yang akan dianalisa adalah laporan cuaca wilayah seattle selama 3 tahun dari 1 januari 2012 hingga 31 desember 2015,dataset laporan cuaca kali ini memiliki fitur  yakni :
+st.markdown('''   Dataset yang akan dianalisa adalah laporan cuaca wilayah seattle selama 4 tahun dari 1 januari 2012 hingga 31 desember 2015,dataset laporan cuaca kali ini memiliki fitur  yakni :
 - Temperatur minimal
 - Temperatur maximal
-- Pengendapan (precipation)
+- Curah hujan (precipitation)
 - Kecepatan angin
  ''')
 

@@ -46,7 +46,8 @@ if Predict:
         max_temp = float(input_max_temp)
         min_temp = float(input_min_temp)
         wind = float(input_wind)
-        prediction = knn.predict([[precipation,min_temp,max_temp,wind]])[0]
+        # Same column order as finaldata.csv: precipitation, temp_max, temp_min, wind
+        prediction = knn.predict(pd.DataFrame([[precipation, max_temp, min_temp, wind]], columns=X.columns))[0]
         result = str(prediction)
         if result =='drizzle':
             st.subheader(f"Prediction : {result}")
